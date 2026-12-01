@@ -1,16 +1,11 @@
 import './App.css'
 import './main.css'
-import { MainPage } from './pages/MainPage'
-import { Router } from 'react-router'
+import { RouterProvider } from 'react-router/dom';
+import { router } from './router/router';
 
 function App() {
 
-  return (
-    <section id="center">
-      <MainPage/>
-      <Login/>
-    </section>
-  )
+  return <RouterProvider router={router} />;
 }
 
 export default App
