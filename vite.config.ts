@@ -9,6 +9,8 @@ export default defineConfig({
     alias: {
       '@img': path.resolve(__dirname, 'src/img'),
       '@avatars': path.resolve(__dirname, 'src/img/avatars'),
+      '@pages': path.resolve(__dirname, 'src/pages'),
+      '@layout': path.resolve(__dirname, 'src/layouts'),
     },
   },
 })

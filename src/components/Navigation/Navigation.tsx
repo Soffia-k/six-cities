@@ -1,4 +1,4 @@
-import { CitiesLink } from "../CitiesLink/CitiesLink";
+import { CitiesLink } from "./CitiesLink/CitiesLink";
 
 export function Navigation() {
     return (

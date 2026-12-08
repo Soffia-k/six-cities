@@ -15,6 +15,13 @@
     "moduleDetection": "force",
     "noEmit": true,
     "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@img/*": ["src/img/*"],
+      "@avatars/*": ["src/img/avatars/*"],
+      "@pages/*": ["src/pages/*"],
+      "@layout/*": ["src/layouts/*"]
+    },
 
     /* Linting */
     "noUnusedLocals": true,
