@@ -1,10 +1,8 @@
-import { Navigate } from 'react-router';
+import { Navigate, Outlet } from 'react-router';
 
 export function GuestRoute() {
 
     const isAuth = false;
 
-    return (
-        <Navigate to={isAuth ? "/" : "/login"} />
-    );
+    return isAuth ? <Navigate to="/" /> : <Outlet />;
 }

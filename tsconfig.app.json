@@ -19,7 +19,8 @@
     "paths": {
       "@img/*": ["src/img/*"],
       "@avatars/*": ["src/img/avatars/*"],
-      "@pages/*": ["src/pages/*"]
+      "@pages/*": ["src/pages/*"],
+      "@layout/*": ["src/layouts/*"]
     },
 
     /* Linting */

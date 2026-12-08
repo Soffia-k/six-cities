@@ -1,10 +1,8 @@
-import { Navigate } from 'react-router';
+import { Navigate, Outlet } from 'react-router';
 
 export function ProtectedRoute() {
 
     const isAuth = true;
 
-    return (
-        <Navigate to={isAuth ? "/favourites" : "/login"} />
-    );
+    return isAuth ? <Outlet /> : <Navigate to="/login" />
 }
