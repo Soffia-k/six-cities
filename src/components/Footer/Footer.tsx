@@ -1,10 +1,12 @@
+import { Logo } from '../Logo/Logo';
+import "./Footer.scss";
+
 export function Footer() {
     return (
         <footer className="footer">
             <div className="container footer__inner">
                 <a className="logo" href="/" aria-label="Шесть городов - на главную">
-                    <img className="logo__mark" src="img/logo.svg" width="32" height="32" alt="" />
-                    <span className="logo__text">six<span>cities</span></span>
+                    <Logo />
                 </a>
                 <p>Учебный проект</p>
             </div>

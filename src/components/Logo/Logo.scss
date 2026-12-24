@@ -1,0 +1,19 @@
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: var(--tap);
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -0.02em;
+
+    &__mark {
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+    }
+
+    &__text span {
+        color: var(--color-primary);
+    }
+}

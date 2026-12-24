@@ -1,4 +1,4 @@
-import { MapPin } from "../MapPin/MapPin";
+import { MapPin } from "./MapPin/MapPin";
 
 export function Map() {
     return (

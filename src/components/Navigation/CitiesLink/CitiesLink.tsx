@@ -1,3 +1,5 @@
+import "./CitiesLink.scss";
+
 type CitiesLinkType = {
     name: string;
     href: string;
