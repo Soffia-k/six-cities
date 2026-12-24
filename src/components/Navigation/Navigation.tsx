@@ -1,4 +1,5 @@
 import { CitiesLink } from "./CitiesLink/CitiesLink";
+import "./Navigation.scss";
 
 export function Navigation() {
     return (

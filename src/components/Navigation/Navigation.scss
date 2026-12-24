@@ -1,0 +1,26 @@
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.cities {
+  padding: 16px 0;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.cities__list {
+  display: flex;
+  gap: 8px;
+  /* На узких экранах города прокручиваются по горизонтали */
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 0 calc(var(--gutter) * -1);
+  padding: 0 var(--gutter);
+}
+
+.cities__list::-webkit-scrollbar {
+  display: none;
+}

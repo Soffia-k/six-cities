@@ -1,4 +1,4 @@
-import { ViewSwitchElement } from "../ViewSwitchElement/ViewSwitchElement";
+import { ViewSwitchElement } from "./ViewSwitchElement/ViewSwitchElement";
 
 export function ViewSwitch() {
     return (
